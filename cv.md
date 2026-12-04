@@ -241,6 +241,8 @@ Daniel Fuller __bold__
 131.	Forbes, D. A., Bangma, J., Neilson, C., Forbes, J., **Fuller, D.**, & Furniss, S. Saskatchewan residents’ access to the Cochrane Library. Canadian Journal of Library and Information Practice and Research. 2007, 2(2).
 
 ### <span style="color:#81112c">Published Conference Papers</span>
+
+1. Yuduo J, Stanley K, __Fuller D__, Howarth B. TrajECT: Extensible and Generalizable City-Level Trajectory Generation Using Tile-Conditioned Diffusion Model. AAAI Conference on Artificial Intelligence. Montréal, Canada. February 16-23, 2027.
 1.	*Alfosool, A.M.S.*, Chen, Y., **Fuller, D.** Road Importance Using Complex-Networks, Graph Reduction & Interpolation. 2020 International Conference on Computing, Networking and Communications (ICNC). Hawaii, USA. February 2020. [https://doi.org/10.1109/ICNC47757.2020.9049768](https://doi.org/10.1109/ICNC47757.2020.9049768).
 2.	Zhang R, Stanley K, Bell S, **Fuller D.** A Feature Set for Spatial Behavior Characterization. SIG Spatial 2018: Proceedings of the 26th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems. Seattle, USA. November 2018. [https://doi.org/10.1145/3274895.3274973](https://doi.org/10.1145/3274895.3274973).
 
