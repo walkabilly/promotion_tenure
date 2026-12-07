@@ -725,6 +725,7 @@ Scholarship Writing Mentorship Program, Department of Social and Preventive Medi
 
 ### <span style="color:#81112c">Media</span>
 
+1. Piste Cyclable sur le rue Broadway à Vancouver. Panorama Avec Rudy Desjardins. December 7th, 2026.
 1. Do mobility scooters belong on the sidewalk or road? Guest Speaker - Blue Sky with Leisha Grebinski. June 30th, 2026. [https://www.cbc.ca/listen/live-radio/1-189-blue-sky/clip/16223963-do-mobility-scooters-belong-sidewalk-road](https://www.cbc.ca/listen/live-radio/1-189-blue-sky/clip/16223963-do-mobility-scooters-belong-sidewalk-road)
 1. Tod Fox talks road safety on anniversary of wife's cycling death. Saskatoon Star Pheonix - Brody Langage. May 27, 2026. [https://thestarphoenix.com/news/local-news/tod-fox-talks-road-safety-on-anniversary-of-wifes-cycling-death](https://thestarphoenix.com/news/local-news/tod-fox-talks-road-safety-on-anniversary-of-wifes-cycling-death).
 1. AI-powered tech helps amateur athletes train like the pros. The Globe and Mail - Josh Greenblatt. November 4, 2024. [https://www.theglobeandmail.com/life/article-ai-powered-tech-helps-amateur-athletes-train-like-the-pros/](https://www.theglobeandmail.com/life/article-ai-powered-tech-helps-amateur-athletes-train-like-the-pros/)
